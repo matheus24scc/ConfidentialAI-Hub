@@ -195,3 +195,12 @@ This project is licensed under the **Apache License 2.0** – see the [LICENSE](
 
 *Built with ❤️ for confidential AI.*  
 *Let’s keep AI workloads private, verifiable, and trustworthy.*
+
+## Status (checkup 2026-08-18)
+> Revisado na campanha de repo-checkup. Relatorio completo: `~/repo-checkup/reports/ConfidentialAI-Hub.md` (local do mantenedor, nao no repo).
+- **Build/Install**: scaffold/referencia sem build
+- **Smoke test**: N/A
+- **Para rodar de ponta-a-ponta precisa de**: nenhum servico externo
+- **Inconsistencias conhecidas (README vs codigo)**: nenhuma
+- **Seguranca**: sem vulns altas remediadas automaticamente
+- **Estado resumido**: scaffold/referencia sem app para rodar
